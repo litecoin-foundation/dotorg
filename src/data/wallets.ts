@@ -48,30 +48,30 @@ export const litecoinCoreDownloads: DownloadInfo[] = [
 
 export const electrumLTCDownloads: DownloadInfo[] = [
   {
-    version: "4.2.2.1",
+    version: "4.8.3",
     platform: "Windows 64-bit",
-    size: "28.5 MB",
-    filename: "electrum-ltc-4.2.2.1-setup.exe",
+    size: "52.2 MB",
+    filename: "electrum-4.8.3-setup.exe",
     checksum:
-      "ec0f70cce98f4b1dbef051dc43cd1726fd74f3f9aa030a8961bda37237c517d0",
-    url: "https://electrum-ltc.org/download/electrum-ltc-4.2.2.1-setup.exe",
+      "36a8c81b0d1bc62db34f0fe5ce21c2cf0881bce869444fb90706a212d5efc7c1",
+    url: "https://download.litecoin.org/electrum-4.8.3/electrum-4.8.3-setup.exe",
   },
   {
-    version: "4.2.2.1",
+    version: "4.8.3",
     platform: "macOS",
-    size: "26.7 MB",
-    filename: "electrum-ltc-4.2.2.1.dmg",
+    size: "106.2 MB",
+    filename: "electrum-4.8.3.dmg",
     checksum:
-      "dc71b45bc9cb965578cb819e5c68b027ed80002e5f86195b85259a009fe24373",
-    url: "https://electrum-ltc.org/download/electrum-ltc-4.2.2.1.dmg",
+      "d0a4ef9939c071eea58c11036ac0bb9ba75a522fbca1056419a2c097f047a435",
+    url: "https://download.litecoin.org/electrum-4.8.3/electrum-4.8.3.dmg",
   },
   {
-    version: "4.2.2.1",
+    version: "4.8.3",
     platform: "Linux 64-bit",
-    size: "27.2 MB",
-    filename: "electrum-ltc-4.2.2.1-x86_64.AppImage",
+    size: "95.1 MB",
+    filename: "electrum-4.8.3-x86_64.AppImage",
     checksum:
-      "8c27621f87a51baf5b3a492696606a5b55c72b6a9804e3baa8f161cd7cc5d8f5",
-    url: "https://electrum-ltc.org/download/electrum-ltc-4.2.2.1-x86_64.AppImage",
+      "e68ef73b076a4a848b1497a8cdfb7e5b09b78a7b155de4e1de07e09c871c3978",
+    url: "https://download.litecoin.org/electrum-4.8.3/electrum-4.8.3-x86_64.AppImage",
   },
 ];
