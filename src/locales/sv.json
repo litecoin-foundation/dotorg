@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Uppgraderingen till Litecoin Core {{version}} är enkelriktad: äldre versioner kan inte använda den uppgraderade noddatabasen. Säkerhetskopiera din datakatalog och dina plånböcker först.",
   "hero.tagline": "Litecoin är digitala pengar som möjliggör omedelbara betalningar världen över till nästan ingen kostnad.",
   "hero.learnMore": "Läs mer om Litecoin →",
   "tabs.core": "Litecoin Core",

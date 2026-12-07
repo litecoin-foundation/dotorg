@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Jaunināšana uz Litecoin Core {{version}} ir neatgriezeniska: vecākas versijas nevar izmantot jaunināto mezgla datubāzi. Vispirms izveidojiet datu direktorija un maciņu rezerves kopijas.",
   "hero.tagline": "Litecoin ir digitālā nauda, kas nodrošina tūlītējus maksājumus visā pasaulē par gandrīz nulles izmaksām.",
   "hero.learnMore": "Uzzināt vairāk par Litecoin →",
   "tabs.core": "Litecoin Core",

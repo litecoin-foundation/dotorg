@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Peningkatan ke Litecoin Core {{version}} bersifat satu arah: versi lama tidak dapat menggunakan basis data node yang sudah ditingkatkan. Cadangkan direktori data dan dompet Anda terlebih dahulu.",
   "hero.tagline": "Litecoin adalah uang digital yang memungkinkan pembayaran instan dengan biaya hampir nol ke seluruh dunia.",
   "hero.learnMore": "Pelajari lebih lanjut tentang Litecoin →",
   "tabs.core": "Litecoin Core",

@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Aktualizacja do Litecoin Core {{version}} jest nieodwracalna: starsze wersje nie mogą korzystać z zaktualizowanej bazy danych węzła. Najpierw utwórz kopię zapasową katalogu danych i portfeli.",
   "hero.tagline": "Litecoin to cyfrowa waluta umożliwiająca natychmiastowe płatności na całym świecie przy niemal zerowych kosztach.",
   "hero.learnMore": "Dowiedz się więcej o Litecoin →",
   "tabs.core": "Litecoin Core",

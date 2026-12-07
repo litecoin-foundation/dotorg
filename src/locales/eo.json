@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "La ĝisdatigo al Litecoin Core {{version}} estas unudirekta: pli malnovaj versioj ne povas uzi la ĝisdatigitan nodan datumbazon. Unue savkopiu vian datumdosierujon kaj monujojn.",
   "hero.tagline": "Litecoin estas cifereca mono ebliganta tujajn, preskaŭ senkostajn pagojn tutmonde.",
   "hero.learnMore": "Lernu pli pri Litecoin →",
   "tabs.core": "Litecoin Core",

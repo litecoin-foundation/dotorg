@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Opgraderingen til Litecoin Core {{version}} er envejs: ældre versioner kan ikke bruge den opgraderede node-database. Tag først en sikkerhedskopi af din datamappe og dine tegnebøger.",
   "hero.tagline": "Litecoin er en digital valuta, der muliggør øjeblikkelige betalinger verden over til næsten ingen omkostninger.",
   "hero.learnMore": "Lær mere om Litecoin →",
   "tabs.core": "Litecoin Core",

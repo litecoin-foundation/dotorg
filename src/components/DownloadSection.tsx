@@ -12,7 +12,14 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import { Download, ChevronDown, Shield, Copy, Info } from "lucide-react";
+import {
+  Download,
+  ChevronDown,
+  Shield,
+  Copy,
+  Info,
+  TriangleAlert,
+} from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import {
   litecoinCoreDownloads,
@@ -26,6 +33,45 @@ interface DownloadSectionProps {
   nodeType: NodeType;
 }
 
+// Browsers report "MacIntel" on every Mac, so look at the GPU instead:
+// Intel Macs have Intel/AMD/NVIDIA graphics. Safari hides the GPU name,
+// so Safari on an Intel Mac still gets the Apple Silicon build by default.
+const isIntelMac = (): boolean => {
+  try {
+    const gl = document.createElement("canvas").getContext("webgl");
+    const info = gl?.getExtension("WEBGL_debug_renderer_info");
+    if (!gl || !info) return false;
+    const renderer = String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL));
+    return /intel|amd|radeon|nvidia/i.test(renderer);
+  } catch {
+    return false;
+  }
+};
+
+// Detect user's OS: platform names to try, most specific first
+const detectOS = (): string[] => {
+  const userAgent = window.navigator.userAgent.toLowerCase();
+  const platform = window.navigator.platform.toLowerCase();
+
+  if (platform.includes("mac")) {
+    return [
+      isIntelMac() ? "macOS (Intel)" : "macOS (Apple Silicon)",
+      "macOS",
+    ];
+  } else if (platform.includes("linux")) {
+    // Check if ARM
+    if (userAgent.includes("arm") || userAgent.includes("aarch64")) {
+      return ["Linux ARM64"];
+    }
+    return ["Linux 64-bit"];
+  } else if (platform.includes("win")) {
+    return ["Windows 64-bit"];
+  }
+
+  // Default to Windows
+  return ["Windows 64-bit"];
+};
+
 const DownloadSection = ({ nodeType }: DownloadSectionProps) => {
   const [isExpanded, setIsExpanded] = useState(false);
   const { toast } = useToast();
@@ -34,37 +80,18 @@ const DownloadSection = ({ nodeType }: DownloadSectionProps) => {
   const allDownloads =
     nodeType === "full-node" ? litecoinCoreDownloads : electrumLTCDownloads;
 
-  // Detect user's OS
-  const detectOS = (): string => {
-    const userAgent = window.navigator.userAgent.toLowerCase();
-    const platform = window.navigator.platform.toLowerCase();
-
-    if (platform.includes("mac")) {
-      return "macOS";
-    } else if (platform.includes("linux")) {
-      // Check if ARM
-      if (userAgent.includes("arm") || userAgent.includes("aarch64")) {
-        return "Linux ARM64";
-      }
-      return "Linux 64-bit";
-    } else if (platform.includes("win")) {
-      return "Windows 64-bit";
-    }
-
-    // Default to Windows
-    return "Windows 64-bit";
-  };
-
   const [primaryDownload, setPrimaryDownload] = useState<DownloadInfo>(
     allDownloads[0],
   );
   const [otherDownloads, setOtherDownloads] = useState<DownloadInfo[]>([]);
 
   useEffect(() => {
-    const detectedOS = detectOS();
+    const candidates = detectOS();
     const detected =
-      allDownloads.find((d) => d.platform === detectedOS) || allDownloads[0];
-    const others = allDownloads.filter((d) => d.platform !== detectedOS);
+      candidates
+        .map((name) => allDownloads.find((d) => d.platform === name))
+        .find((d) => d !== undefined) ?? allDownloads[0];
+    const others = allDownloads.filter((d) => d !== detected);
 
     setPrimaryDownload(detected);
     setOtherDownloads(others);
@@ -87,15 +114,35 @@ const DownloadSection = ({ nodeType }: DownloadSectionProps) => {
     <div className="space-y-6">
       {/* Primary Download */}
       <div className="text-center space-y-4">
-        <a href={primaryDownload.url} download className="inline-block">
-          <Button
-            size="lg"
-            className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg font-semibold glow-effect transition-all duration-300 hover:scale-105"
+        {/* The column is as wide as the download button. The notice's
+            w-0 + min-w-full keeps its text from widening the column,
+            then stretches it to the button's width. */}
+        <div className="mx-auto grid w-fit max-w-full gap-6">
+          {nodeType === "full-node" && (
+            <div
+              role="note"
+              className="w-0 min-w-full flex items-start gap-2 rounded-lg border border-primary/40 bg-primary/10 p-3 text-start text-sm text-light-grey"
+            >
+              <TriangleAlert className="h-4 w-4 shrink-0 mt-0.5 text-primary" />
+              <p>
+                {t("notice.upgrade", { version: primaryDownload.version })}
+              </p>
+            </div>
+          )}
+          <a
+            href={primaryDownload.url}
+            download
+            className="inline-block max-w-full"
           >
-            <Download className="me-2 h-5 w-5" />
-            {downloadButtonText}
-          </Button>
-        </a>
+            <Button
+              size="lg"
+              className="max-w-full h-auto min-h-11 sm:h-11 whitespace-normal sm:whitespace-nowrap bg-primary hover:bg-primary/90 text-primary-foreground px-5 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold glow-effect transition-all duration-300 hover:scale-105"
+            >
+              <Download className="me-2 h-5 w-5" />
+              {downloadButtonText}
+            </Button>
+          </a>
+        </div>
 
         <div className="text-sm text-muted-foreground flex items-center justify-center gap-2">
           <span>

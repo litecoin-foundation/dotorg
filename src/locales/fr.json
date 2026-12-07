@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "La mise à niveau vers Litecoin Core {{version}} est irréversible : les versions antérieures ne peuvent pas utiliser la base de données du nœud mise à niveau. Sauvegardez d'abord votre répertoire de données et vos portefeuilles.",
   "hero.tagline": "Litecoin est une monnaie numérique permettant des paiements instantanés à coût quasi nul dans le monde entier.",
   "hero.learnMore": "En savoir plus sur Litecoin →",
   "tabs.core": "Litecoin Core",

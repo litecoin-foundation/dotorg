@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Das Upgrade auf Litecoin Core {{version}} ist nicht umkehrbar: Ältere Versionen können die aktualisierte Node-Datenbank nicht verwenden. Sichern Sie zuerst Ihr Datenverzeichnis und Ihre Wallets.",
   "hero.tagline": "Litecoin ist eine digitale Währung für sofortige Zahlungen weltweit zu nahezu null Kosten.",
   "hero.learnMore": "Mehr über Litecoin erfahren →",
   "tabs.core": "Litecoin Core",

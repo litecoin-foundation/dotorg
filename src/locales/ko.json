@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Litecoin Core {{version}} 업그레이드는 되돌릴 수 없습니다. 이전 버전은 업그레이드된 노드 데이터베이스를 사용할 수 없습니다. 먼저 데이터 디렉터리와 지갑을 백업하세요.",
   "hero.tagline": "Litecoin은 전 세계 어디서나 즉각적이고 거의 무료에 가까운 결제를 가능하게 하는 디지털 화폐입니다.",
   "hero.learnMore": "Litecoin에 대해 자세히 알아보기 →",
   "tabs.core": "Litecoin Core",

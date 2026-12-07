@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Litecoin Core {{version}} へのアップグレードは元に戻せません。旧バージョンではアップグレード後のノードデータベースを使用できません。先にデータディレクトリとウォレットをバックアップしてください。",
   "hero.tagline": "Litecoin は、世界中で即時かつほぼ無料の決済を可能にするデジタル通貨です。",
   "hero.learnMore": "Litecoin について詳しく見る →",
   "tabs.core": "Litecoin Core",

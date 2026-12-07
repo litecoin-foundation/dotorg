@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "升级到 Litecoin Core {{version}} 是单向的：旧版本无法使用升级后的节点数据库。请先备份您的数据目录和钱包。",
   "hero.tagline": "Litecoin 是一种数字货币，可实现全球即时、近乎零成本的支付。",
   "hero.learnMore": "了解更多关于 Litecoin 的信息 →",
   "tabs.core": "Litecoin Core",

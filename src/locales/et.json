@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Uuendus versioonile Litecoin Core {{version}} on ühesuunaline: vanemad versioonid ei saa uuendatud sõlme andmebaasi kasutada. Varunda kõigepealt oma andmekataloog ja rahakotid.",
   "hero.tagline": "Litecoin on digitaalne raha, mis võimaldab koheseid ja peaaegu tasuta makseid üle kogu maailma.",
   "hero.learnMore": "Loe Litecoini kohta lähemalt →",
   "tabs.core": "Litecoin Core",

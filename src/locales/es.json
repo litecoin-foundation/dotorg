@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "La actualización a Litecoin Core {{version}} es irreversible: las versiones anteriores no pueden usar la base de datos del nodo actualizada. Haz primero una copia de seguridad de tu directorio de datos y tus monederos.",
   "hero.tagline": "Litecoin es una moneda digital que permite pagos instantáneos con un coste casi nulo en todo el mundo.",
   "hero.learnMore": "Descubre más sobre Litecoin →",
   "tabs.core": "Litecoin Core",

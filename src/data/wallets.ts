@@ -9,40 +9,67 @@ export interface DownloadInfo {
 
 export const litecoinCoreDownloads: DownloadInfo[] = [
   {
-    version: "0.21.5.8",
+    version: "24.0.1rc1",
     platform: "Windows 64-bit",
-    size: "19.1 MB",
-    filename: "litecoin-0.21.5.8-win64-setup.exe",
+    size: "35.5 MB",
+    filename: "litecoin-24.0.1-rc1-win64-setup.exe",
     checksum:
-      "788671ceef824b8939cd4f7913def63098c6caacf93e5e8d03c215780c905f0f",
-    url: "https://download.litecoin.org/litecoin-0.21.5.8/win/litecoin-0.21.5.8-win64-setup.exe",
+      "0ee19d561144b6e13ad6c2146bdd51854e799984dc37cbc998ff503c333bc452",
+    url: "https://download.litecoin.org/litecoin-24.0.1-rc1/win/litecoin-24.0.1-rc1-win64-setup.exe",
   },
   {
-    version: "0.21.5.8",
-    platform: "macOS",
-    size: "14.6 MB",
-    filename: "litecoin-0.21.5.8-osx.dmg",
+    version: "24.0.1rc1",
+    platform: "macOS (Apple Silicon)",
+    size: "31.2 MB",
+    filename: "litecoin-24.0.1-rc1-arm64-apple-darwin.dmg",
     checksum:
-      "6ea3b94379be34239a521b410260dc92b1fed0e436c2ffb1b72a5065ed5db5c1",
-    url: "https://download.litecoin.org/litecoin-0.21.5.8/osx/litecoin-0.21.5.8-osx.dmg",
+      "00ccf4003124861e99db36c5a8eba21e7f5cb32faba626420a2addc904d2de75",
+    url: "https://download.litecoin.org/litecoin-24.0.1-rc1/osx/litecoin-24.0.1-rc1-arm64-apple-darwin.dmg",
   },
   {
-    version: "0.21.5.8",
+    version: "24.0.1rc1",
+    platform: "macOS (Intel)",
+    size: "34.3 MB",
+    filename: "litecoin-24.0.1-rc1-x86_64-apple-darwin.dmg",
+    checksum:
+      "9b705c4069e977f3b8d04e55cb213c581a70d2dae1b18c679aec0fc060f8a286",
+    url: "https://download.litecoin.org/litecoin-24.0.1-rc1/osx/litecoin-24.0.1-rc1-x86_64-apple-darwin.dmg",
+  },
+  {
+    version: "24.0.1rc1",
     platform: "Linux 64-bit",
-    size: "37 MB",
-    filename: "litecoin-0.21.5.8-x86_64-linux-gnu.tar.gz",
+    size: "53.8 MB",
+    filename: "litecoin-24.0.1-rc1-x86_64-linux-gnu.tar.gz",
     checksum:
-      "43200c9f9d65ebc126ea5833ca9429e144c4b3273da6bb9f4e89fd7450ab1be9",
-    url: "https://download.litecoin.org/litecoin-0.21.5.8/linux/litecoin-0.21.5.8-x86_64-linux-gnu.tar.gz",
+      "fc05d2712aa1a7ac937be8b27531fad8739a9c4f0a7430b64f18cba7348d7c49",
+    url: "https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-x86_64-linux-gnu.tar.gz",
   },
   {
-    version: "0.21.5.8",
+    version: "24.0.1rc1",
     platform: "Linux ARM64",
-    size: "35.7 MB",
-    filename: "litecoin-0.21.5.8-aarch64-linux-gnu.tar.gz",
+    size: "50.9 MB",
+    filename: "litecoin-24.0.1-rc1-aarch64-linux-gnu.tar.gz",
     checksum:
-      "129f55defb9045d5635566382c7b9f6fd227d4106a6fc07847a38b25ff9b29a1",
-    url: "https://download.litecoin.org/litecoin-0.21.5.8/linux/litecoin-0.21.5.8-aarch64-linux-gnu.tar.gz",
+      "0bb7ce3cacfe2e0d5797e00b32136c9972aec3aa4efc5da1221caf3840137552",
+    url: "https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-aarch64-linux-gnu.tar.gz",
+  },
+  {
+    version: "24.0.1rc1",
+    platform: "Linux ARM 32-bit",
+    size: "46.6 MB",
+    filename: "litecoin-24.0.1-rc1-arm-linux-gnueabihf.tar.gz",
+    checksum:
+      "4fe56da5d42a85f7058d9e9ec6670713a8f5c04e08d12e4a5cb5baf83d342b2a",
+    url: "https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-arm-linux-gnueabihf.tar.gz",
+  },
+  {
+    version: "24.0.1rc1",
+    platform: "Linux RISC-V 64-bit",
+    size: "51.4 MB",
+    filename: "litecoin-24.0.1-rc1-riscv64-linux-gnu.tar.gz",
+    checksum:
+      "4e895bb755e367f877e03440e2bcfeeed928c2664ae7537a93dd6511693fc184",
+    url: "https://download.litecoin.org/litecoin-24.0.1-rc1/linux/litecoin-24.0.1-rc1-riscv64-linux-gnu.tar.gz",
   },
 ];
 

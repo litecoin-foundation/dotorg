@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "The upgrade to Litecoin Core {{version}} is one-way: older versions can't use the upgraded node database. Back up your data directory and wallets first.",
   "hero.tagline": "Litecoin is a digital money enabling instant, near-zero cost payments worldwide.",
   "hero.learnMore": "Learn more about Litecoin →",
   "tabs.core": "Litecoin Core",

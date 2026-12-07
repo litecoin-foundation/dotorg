@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "De upgrade naar Litecoin Core {{version}} is eenrichtingsverkeer: oudere versies kunnen de geüpgradede node-database niet gebruiken. Maak eerst een back-up van je datamap en portemonnees.",
   "hero.tagline": "Litecoin is digitaal geld waarmee je overal ter wereld directe betalingen kunt doen tegen vrijwel geen kosten.",
   "hero.learnMore": "Meer informatie over Litecoin →",
   "tabs.core": "Litecoin Core",

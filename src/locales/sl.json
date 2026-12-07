@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Nadgradnja na Litecoin Core {{version}} je nepovratna: starejše različice ne morejo uporabljati nadgrajene podatkovne zbirke vozlišča. Najprej varnostno kopirajte podatkovno mapo in denarnice.",
   "hero.tagline": "Litecoin je digitalni denar, ki omogoča takojšnja plačila z zanemarljivimi stroški po vsem svetu.",
   "hero.learnMore": "Več o Litecoin →",
   "tabs.core": "Litecoin Core",

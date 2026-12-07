@@ -171,6 +171,18 @@
     animation-delay: 350ms;
   }
 
+  .download-card:nth-child(4) {
+    animation-delay: 400ms;
+  }
+
+  .download-card:nth-child(5) {
+    animation-delay: 450ms;
+  }
+
+  .download-card:nth-child(6) {
+    animation-delay: 500ms;
+  }
+
   @keyframes fadeInUp {
     from {
       opacity: 0;

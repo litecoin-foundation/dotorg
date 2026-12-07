@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Päivitys Litecoin Core {{version}} -versioon on yksisuuntainen: vanhemmat versiot eivät voi käyttää päivitettyä solmun tietokantaa. Varmuuskopioi ensin datahakemistosi ja lompakkosi.",
   "hero.tagline": "Litecoin on digitaalista rahaa, joka mahdollistaa välittömät ja lähes kuluttomat maksut kaikkialla maailmassa.",
   "hero.learnMore": "Lue lisää Litecoinista →",
   "tabs.core": "Litecoin Core",

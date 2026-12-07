@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Việc nâng cấp lên Litecoin Core {{version}} là một chiều: các phiên bản cũ hơn không thể dùng cơ sở dữ liệu nút đã được nâng cấp. Hãy sao lưu thư mục dữ liệu và các ví của bạn trước.",
   "hero.tagline": "Litecoin là tiền kỹ thuật số cho phép thanh toán tức thì trên toàn thế giới với chi phí gần như bằng không.",
   "hero.learnMore": "Tìm hiểu thêm về Litecoin →",
   "tabs.core": "Litecoin Core",

@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Litecoin Core {{version}} sürümüne yükseltme geri alınamaz: eski sürümler yükseltilmiş düğüm veritabanını kullanamaz. Önce veri dizininizi ve cüzdanlarınızı yedekleyin.",
   "hero.tagline": "Litecoin, dünya genelinde anlık ve neredeyse sıfır maliyetli ödemeler yapmanızı sağlayan dijital bir para birimidir.",
   "hero.learnMore": "Litecoin hakkında daha fazla bilgi edinin →",
   "tabs.core": "Litecoin Core",

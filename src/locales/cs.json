@@ -1,4 +1,5 @@
 {
+  "notice.upgrade": "Upgrade na Litecoin Core {{version}} je nevratný: starší verze nemohou upgradovanou databázi uzlu používat. Nejprve si zálohujte datový adresář a peněženky.",
   "hero.tagline": "Litecoin je digitální měna umožňující okamžité platby po celém světě s téměř nulovými poplatky.",
   "hero.learnMore": "Zjistěte více o Litecoin →",
   "tabs.core": "Litecoin Core",
